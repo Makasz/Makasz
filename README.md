@@ -2,52 +2,28 @@
 
 ### Hands-on Engineering Leader | Data Platforms & AI Products
 
-I build scalable data platforms and engineering solutions
-that turn complex business requirements into reliable
-production systems.
+I build data platforms that turn complex business requirements into reliable production systems. I'm currently Director of Price Optimization at Fetcherr, where I combine hands-on engineering with leading data engineering and data science teams.
 
-I'm currently Director of Price Optimization at Fetcherr,
-combining hands-on engineering with leadership of
-multidisciplinary data engineering and data science teams.
+## Featured project
 
-## My engineering approach
+**[retail-inventory-ledger](https://github.com/Makasz/retail-inventory-ledger)**: correct store stock from events that arrive duplicated, late, out of order, corrected, or not at all. Balances that a missing event could have changed are flagged instead of being reported as fact. Python and SQL, with documented trade-offs and limits.
 
-- **Build from zero:** design and implement systems from
-  initial business requirements to production.
-- **Pragmatic engineering:** validate ideas before investing
-  in complex infrastructure.
-- **Product thinking:** understand the business domain,
-  challenge assumptions and focus on measurable outcomes.
-- **Production ownership:** prioritize data correctness,
-  reliability, performance and cost efficiency.
+## How I work
+
+- **Validate before building.** Test the idea cheaply before investing in complex infrastructure.
+- **Start from the business.** Understand the domain, challenge assumptions and agree on a measurable outcome.
+- **Own it in production.** Data correctness, reliability, performance and cost are part of the job.
 
 ## Technical expertise
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, SQL, PySpark |
+| Languages | Python, SQL |
 | Distributed processing | Spark, Ray, Apache Beam |
 | Data platforms | ClickHouse, BigQuery, Apache Iceberg |
-| Cloud | Google Cloud Platform, Dataflow |
-| Orchestration | Airflow, Dagster |
-| Engineering | Docker, CI/CD, Automated Testing |
+| Cloud and orchestration | Google Cloud, Dataflow, Airflow, Dagster |
 | AI-assisted development | Claude Code, Codex, Cursor, OpenSpec |
 
-## Current interests
+Most of my professional work is in proprietary systems. Many of the older repositories here are from my university years.
 
-- Scalable data platforms and medallion architectures
-- Data quality, reconciliation and observability
-- Performance engineering and cloud cost optimization
-- ML feature engineering
-- Forward Deployed Engineering
-- Specification-driven and agent-assisted development
-
-Most of my professional work involves proprietary enterprise
-systems. My public repositories focus on independent
-experiments and reusable engineering concepts.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/mikolaj-lesny/)
-
-Based in Poznań, Poland.
+Poznań, Poland · [LinkedIn](https://www.linkedin.com/in/mikolaj-lesny/)
